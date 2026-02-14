@@ -1,3 +1,53 @@
-node_modules
-.env
-.pem
+# =========================
+# SERVER
+# =========================
+PORT=5000
+NODE_ENV=development
+
+# =========================
+# FRONTEND
+# =========================
+FRONTEND_URL=
+
+# =========================
+# DATABASE
+# =========================
+MONGO_URI=
+
+# =========================
+# AUTH
+# =========================
+JWT_SECRET=super_super_secret_key
+JWT_EXPIRE=7d
+
+# =========================
+# REDIS
+# =========================
+REDIS_HOST=
+REDIS_PORT=
+REDIS_PASSWORD=
+REDIS_TLS=false
+
+
+
+# =========================
+# AWS S3
+# =========================
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_REGION=
+AWS_S3_BUCKET=
+
+# =========================
+# EMAIL (SMTP)
+# =========================
+EMAIL_HOST=
+EMAIL_PORT=587
+EMAIL_USER=
+EMAIL_PASS=
+EMAIL_FROM=
+
+# =========================
+# AI SERVICE
+# =========================
+AI_SERVICE_URL=http://ai:8000
